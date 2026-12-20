@@ -7,5 +7,10 @@
   "zip_sha256": "13c0076f7e6faea0b308faf7f2f6997c88a593c0ebdecdab789e4a70006e887c",
   "zip_size": 1596642,
   "file_count": 93,
-  "notes": "Hacker Attack Panel V4 — إصلاح إنتاج سريع"
+  "notes": "Hacker Attack Panel V4 — إصلاح إنتاج سريع",
+  "features": [
+    "إصلاح زر إنتاج سريع للجميع حتى يعمل في المزارع الكبيرة",
+    "تحديث اللوحة من برنامج Hacker Attack Panel بضغطة واحدة",
+    "عرض المميزات الجديدة بعد نجاح التحديث"
+  ]
 }
