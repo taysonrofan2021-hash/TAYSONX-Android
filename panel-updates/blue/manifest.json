@@ -1,14 +1,14 @@
 {
   "panel": "blue",
   "version": "V4",
-  "version_code": 19,
+  "version_code": 23,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "a8ad5b66fdbfe69ca7db304f279baaa91684700d98536d8b6eb811b1f36c2d5c",
-  "zip_size": 1589314,
+  "zip_sha256": "01b030d71043483439de3a1c8a8847bb0b22fabba022f868bf3e9dffdffbb60d",
+  "zip_size": 1589294,
   "file_count": 93,
-  "notes": "إصلاح الحصاد اليدوي المتسارع والزراعة",
+  "notes": "تبسيط نافذة هدايا الأصدقاء",
   "features": [
-    "إصلاح الحصاد اليدوي المتسارع والزراعة"
+    "تبسيط نافذة هدايا الأصدقاء"
   ]
 }
