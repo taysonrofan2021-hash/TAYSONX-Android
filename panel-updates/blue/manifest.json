@@ -1,11 +1,11 @@
 {
   "panel": "blue",
-  "version": "V8",
-  "version_code": 8,
+  "version": "V9",
+  "version_code": 9,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "505661a637180a4d4397a119518d70e85976a6aacb86468ba512d92fed49cc37",
-  "zip_size": 1597247,
-  "file_count": 94,
-  "notes": "تحديث تجريبي V8: زر اختبار التحديث في أزرار مهمة"
+  "zip_sha256": "89f701b5b4fb1536cb47a102a72d7ad462fb2e5dede7ca2c0d33bf8ea051b507",
+  "zip_size": 1596642,
+  "file_count": 93,
+  "notes": "اللوحة الزرقا V9 — حذف زر اختبار التحديث"
 }
