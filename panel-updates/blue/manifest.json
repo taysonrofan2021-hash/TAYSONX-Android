@@ -1,13 +1,13 @@
 {
   "panel": "blue",
-  "version": "V5",
-  "version_code": 11,
+  "version": "V4",
+  "version_code": 12,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "81f913b5bbd5f90ea306df8bcf6d38a0f09d9d308e80cfb9f43ac3b274fef406",
+  "zip_sha256": "d6a30220a588641ae04460ad212b92f05b1fc6782cdbaca8b32b3ddb9f53260a",
   "zip_size": 1599506,
   "file_count": 93,
-  "notes": "Hacker Attack Panel V5 — إصلاح الحصاد والزراعة",
+  "notes": "Hacker Attack Panel V4 — إصلاح الحصاد والزراعة",
   "features": [
     "إصلاح الحصاد والزراعة عشان ما يتجاهلوش باقي التربات",
     "الدفعة بقت لحد 1000 تربة",
