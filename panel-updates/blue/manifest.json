@@ -1,11 +1,11 @@
 {
   "panel": "blue",
-  "version": "V7",
-  "version_code": 7,
+  "version": "V8",
+  "version_code": 8,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "a841c4e10660f6860777efb95881413c99a8114ce409b086348b87e5e5d14d72",
-  "zip_size": 1596642,
-  "file_count": 93,
-  "notes": "اللوحة الزرقا V7 - إصلاح زر إنتاج سريع"
+  "zip_sha256": "505661a637180a4d4397a119518d70e85976a6aacb86468ba512d92fed49cc37",
+  "zip_size": 1597247,
+  "file_count": 94,
+  "notes": "تحديث تجريبي V8: زر اختبار التحديث في أزرار مهمة"
 }
