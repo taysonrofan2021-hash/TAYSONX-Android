@@ -1,14 +1,14 @@
 {
   "panel": "blue",
   "version": "V4",
-  "version_code": 24,
+  "version_code": 26,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "c58d6b85b00d5c61f4a45038138dc59770b488a0fe2dee202f259e76ebc101b9",
-  "zip_size": 1589910,
-  "file_count": 93,
-  "notes": "إصلاح عدد الهدايا المرسلة وحصاد كل المزروع حتى 100000",
+  "zip_sha256": "1e74b857119d6569a21c1788e1996842e67af283d86a00c12b12bf490410b14c",
+  "zip_size": 1607950,
+  "file_count": 94,
+  "notes": "تكبير كلام نافذة الهدايا وتسريع الاستجابة للضغط وإضافة قناص المتجر العالمي بأسعار محددة",
   "features": [
-    "إصلاح عدد الهدايا المرسلة وحصاد كل المزروع حتى 100000"
+    "تكبير كلام نافذة الهدايا وتسريع الاستجابة للضغط وإضافة قناص المتجر العالمي بأسعار محددة"
   ]
 }
