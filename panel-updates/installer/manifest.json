@@ -1,10 +1,10 @@
 {
   "app": "installer",
-  "version": "1.5",
-  "version_code": 20,
+  "version": "",
+  "version_code": 21,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/installer/installer.b64",
   "encoding": "base64",
-  "apk_sha256": "84d2c1f23eacada59ca38db508451af00ccd86d450692b4cf19dde4a78430d10",
+  "apk_sha256": "e6443ce17f465f0e35042a11743faf5fbe787dd63d7289f533487a313bfa2278",
   "apk_size": 1901522,
-  "notes": "نافذة المميزات الجديدة بعد تحديث اللوحة"
+  "notes": "Hacker Attack Panel"
 }
