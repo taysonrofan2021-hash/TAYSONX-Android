@@ -1,11 +1,11 @@
 {
   "panel": "blue",
-  "version": "V9",
-  "version_code": 9,
+  "version": "V4",
+  "version_code": 10,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "89f701b5b4fb1536cb47a102a72d7ad462fb2e5dede7ca2c0d33bf8ea051b507",
+  "zip_sha256": "13c0076f7e6faea0b308faf7f2f6997c88a593c0ebdecdab789e4a70006e887c",
   "zip_size": 1596642,
   "file_count": 93,
-  "notes": "اللوحة الزرقا V9 — حذف زر اختبار التحديث"
+  "notes": "Hacker Attack Panel V4 — إصلاح إنتاج سريع"
 }
