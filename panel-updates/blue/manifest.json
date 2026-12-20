@@ -1,13 +1,13 @@
 {
   "panel": "blue",
   "version": "V4",
-  "version_code": 17,
+  "version_code": 18,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "ea0f1c2102ef28cf165db501c998c78454a8a5c2bf4708f8dba534373f82a579",
-  "zip_size": 1593154,
+  "zip_sha256": "4ef62f039157e63f78863b2c0bb0dbff656f6a127df4a4f5fff59a65b5d31c38",
+  "zip_size": 1588730,
   "file_count": 93,
-  "notes": "Hacker Attack Panel V4 — إصلاح الحصاد والزراعة",
+  "notes": "إصلاح الحصاد والزراعة",
   "features": [
     "إصلاح الحصاد والزراعة"
   ]
