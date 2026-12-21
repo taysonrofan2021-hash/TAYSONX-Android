@@ -1,10 +1,10 @@
 {
   "app": "installer",
   "version": "",
-  "version_code": 43,
+  "version_code": 44,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/installer/installer.b64",
   "encoding": "base64",
-  "apk_sha256": "82ed8238ccf38ecb5fcc5f3f1921d138561e45c625acbd7b430c4e1486286cc5",
-  "apk_size": 2651220,
+  "apk_sha256": "1da66089fe0d5369ae83af926268b57cb41cff265b9cc8d3d706888d79318475",
+  "apk_size": 2511956,
   "notes": "Hacker Attack Panel"
 }
