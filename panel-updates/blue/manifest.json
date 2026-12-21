@@ -1,14 +1,14 @@
 {
   "panel": "blue",
   "version": "V4",
-  "version_code": 37,
+  "version_code": 38,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "3fe5e9f325bf24ea4e4df4857d51ddee26603a473ea26bc97b178775f2a5d8fc",
-  "zip_size": 1602733,
+  "zip_sha256": "955c61864165946001c901b929df1e7fa0a3fb52dbe96112b9d12acc72c9a658",
+  "zip_size": 1602885,
   "file_count": 94,
-  "notes": "نقل تجهيز الكشك تلقائي إلى أزرار مهمة وحذف خانة للأغنياء فقط",
+  "notes": "إصلاح تنسيق نافذة هدايا الأصدقاء وظهور الكلام داخل الأزرار",
   "features": [
-    "نقل تجهيز الكشك تلقائي إلى أزرار مهمة وحذف خانة للأغنياء فقط"
+    "إصلاح تنسيق نافذة هدايا الأصدقاء وظهور الكلام داخل الأزرار"
   ]
 }
