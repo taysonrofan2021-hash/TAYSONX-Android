@@ -1,14 +1,14 @@
 {
   "panel": "blue",
   "version": "V4",
-  "version_code": 36,
+  "version_code": 37,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "ab243cecc4fe4ed692121f165561cf181956f5f14e8a62af41b7ec87219e8a5e",
-  "zip_size": 1602757,
+  "zip_sha256": "3fe5e9f325bf24ea4e4df4857d51ddee26603a473ea26bc97b178775f2a5d8fc",
+  "zip_size": 1602733,
   "file_count": 94,
-  "notes": "حذف قناص المتجر العالمي وإضافة تجهيز الكشك تلقائي",
+  "notes": "نقل تجهيز الكشك تلقائي إلى أزرار مهمة وحذف خانة للأغنياء فقط",
   "features": [
-    "حذف قناص المتجر العالمي وإضافة تجهيز الكشك تلقائي"
+    "نقل تجهيز الكشك تلقائي إلى أزرار مهمة وحذف خانة للأغنياء فقط"
   ]
 }
