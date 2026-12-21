@@ -1,14 +1,14 @@
 {
   "panel": "blue",
   "version": "V4",
-  "version_code": 31,
+  "version_code": 33,
   "zip_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/blue/panel.b64",
   "encoding": "base64",
-  "zip_sha256": "2eee4ac2e9a38b9fd8e358ca392bc608c10b8b1030f0e95e4894f81d0c8d535d",
-  "zip_size": 1616803,
+  "zip_sha256": "9a47f93500d0a2b48457b18fb1dda2c2645797670ff8db73fcd356ff5eece60e",
+  "zip_size": 1617379,
   "file_count": 94,
-  "notes": "إصلاح تنسيق نافذة قناص العالمي وقراءة أسعار المتجر مباشرة واختيار النجمة والسعر والعدد",
+  "notes": "إصلاح تداخل أزرار قناص العالمي وربط كل نجمة بأسعارها الصحيحة وتكبير كلام النافذة",
   "features": [
-    "إصلاح تنسيق نافذة قناص العالمي وقراءة أسعار المتجر مباشرة واختيار النجمة والسعر والعدد"
+    "إصلاح تداخل أزرار قناص العالمي وربط كل نجمة بأسعارها الصحيحة وتكبير كلام النافذة"
   ]
 }
