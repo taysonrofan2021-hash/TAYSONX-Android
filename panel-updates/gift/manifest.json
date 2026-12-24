@@ -1,10 +1,10 @@
 {
   "app": "gift",
-  "version": "3.9",
-  "version_code": 16,
+  "version": "4.0",
+  "version_code": 17,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/gift.b64",
   "encoding": "base64",
-  "apk_sha256": "3e766da81220f5eaae4cadc22b7485a3c21af68301369124719fa7e1063506bd",
-  "apk_size": 856480,
-  "notes": "نسخ حقيقية ببروفايل وملفات لوحدها ومنع تكرار النسخة الأساسية وإصلاح فصل التحميل"
+  "apk_sha256": "e3a875998141153e471bf5748981e21b000c05780824e383524a12f87fdce552",
+  "apk_size": 860576,
+  "notes": "ناسخ مدمج: نسخة معزولة لكل مزرعة من اللعبة الأساسية الواحدة وإصلاح فصل التحميل عند 70%"
 }
