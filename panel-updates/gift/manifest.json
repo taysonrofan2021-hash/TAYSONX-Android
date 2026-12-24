@@ -1,10 +1,10 @@
 {
   "app": "gift",
-  "version": "3.8",
-  "version_code": 15,
+  "version": "3.9",
+  "version_code": 16,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/gift.b64",
   "encoding": "base64",
-  "apk_sha256": "b6d1994d29b4ce5cd5e9d95558655817dc502c6a6f6d5cffdf98f9be292c7d4b",
+  "apk_sha256": "3e766da81220f5eaae4cadc22b7485a3c21af68301369124719fa7e1063506bd",
   "apk_size": 856480,
-  "notes": "Hacker Attack Gift 3.8 — إصلاح فحص التحديث: تجاوز كاش السيرفر وعرض نسختك ونسخة السيرفر، وفيه إصلاح قفل اللعبة وقت التحميل"
+  "notes": "نسخ حقيقية ببروفايل وملفات لوحدها ومنع تكرار النسخة الأساسية وإصلاح فصل التحميل"
 }
