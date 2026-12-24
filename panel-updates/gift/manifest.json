@@ -1,10 +1,10 @@
 {
   "app": "gift",
-  "version": "3.6",
-  "version_code": 13,
+  "version": "3.7",
+  "version_code": 14,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/gift.b64",
   "encoding": "base64",
-  "apk_sha256": "77fab4189e2093e92c815ae6872119209fc386f8d5af6410b831b125985f2f5d",
+  "apk_sha256": "f0b962b12063d46c7fe1ed2ee34d53115751cc93545e87a51d968fc4c2e07d08",
   "apk_size": 856480,
-  "notes": "Hacker Attack Gift 3.6 — فتح النسخ المرسلة الصحيحة فورًا، قفل النوافذ المعطلة، إيقاف فوري"
+  "notes": "Hacker Attack Gift 3.7 — إصلاح قفل اللعبة وقت تحميل المزرعة: المساعد يستنى الشاشة تستقر ومبيقفلش غير النوافذ الترحيبية المعروفة"
 }
