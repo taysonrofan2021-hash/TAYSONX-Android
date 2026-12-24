@@ -1,13 +1,13 @@
 {
   "app": "gift",
-  "version": "5.6",
-  "version_code": 24,
+  "version": "5.7",
+  "version_code": 25,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/gift.b64",
   "encoding": "base64",
   "apk_sha256": "e64c32624f0257aeae5190c82e7b8f139ff87b4801d1e2d1959352a089b260a8",
   "apk_size": 872840,
-  "parts_version": "5.6",
-  "parts_version_code": 24,
+  "parts_version": "5.7",
+  "parts_version_code": 25,
   "parts": [
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part00.b64",
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part01.b64",
@@ -22,7 +22,7 @@
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part10.b64",
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part11.b64"
   ],
-  "parts_sha256": "df9656289d8465731e0ca3145002bdee2f73f9211857fe9060c838aa2d82cbda",
+  "parts_sha256": "72c6d12cb07c8837a27968cacef8526ad2a1deff31b5eb0dd3bf748604ee6612",
   "parts_size": 5378124,
-  "notes": "Fast virtual copy creation: share/link game Resources once instead of copying 3x, progress dialog with elapsed time, no recopy when ready"
+  "notes": "Fix resource source/path mapping for 1001003: seed cache table and dataDir Resources from original, verify seed, repair old copies"
 }
