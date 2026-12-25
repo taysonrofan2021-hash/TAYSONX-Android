@@ -1,13 +1,13 @@
 {
   "app": "gift",
-  "version": "7.7",
-  "version_code": 45,
+  "version": "7.8",
+  "version_code": 46,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/gift.b64",
   "encoding": "base64",
   "apk_sha256": "e64c32624f0257aeae5190c82e7b8f139ff87b4801d1e2d1959352a089b260a8",
   "apk_size": 872840,
-  "parts_version": "7.7",
-  "parts_version_code": 45,
+  "parts_version": "7.8",
+  "parts_version_code": 46,
   "parts": [
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part00.b64",
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part01.b64",
@@ -24,7 +24,7 @@
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part12.b64",
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part13.b64"
   ],
-  "parts_sha256": "f36296cea993d6b1a764da6ce95c807b69e28920551a029c02c61124690be661",
-  "parts_size": 5869725,
-  "notes": "Per-copy Facebook browser isolation all Android + account session pinning"
+  "parts_sha256": "43bfb804a41ff22567c7cb2a94cdceb96ed4849bd7527f5b1979076957fdf3c6",
+  "parts_size": 5886109,
+  "notes": "Per-copy Facebook browser profile generation, legacy shared profile cleared, fresh login"
 }
