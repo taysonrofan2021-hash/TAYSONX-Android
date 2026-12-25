@@ -1,13 +1,13 @@
 {
   "app": "gift",
-  "version": "7.0",
-  "version_code": 38,
+  "version": "7.1",
+  "version_code": 39,
   "apk_url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/gift.b64",
   "encoding": "base64",
   "apk_sha256": "e64c32624f0257aeae5190c82e7b8f139ff87b4801d1e2d1959352a089b260a8",
   "apk_size": 872840,
-  "parts_version": "7.0",
-  "parts_version_code": 38,
+  "parts_version": "7.1",
+  "parts_version_code": 39,
   "parts": [
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part00.b64",
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part01.b64",
@@ -24,7 +24,7 @@
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part12.b64",
     "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/gift/parts/gift.part13.b64"
   ],
-  "parts_sha256": "9d5e05887f84905b2b1e8dbf85c499636ff90fe3c569f8fd9b98d8022f5bdba4",
+  "parts_sha256": "eb316ef7eb45ecfa84afaeb3fd417e17cebe007020136e83560d9133402c685b",
   "parts_size": 5869725,
-  "notes": "إصلاح تشغيل النسخة جوه جاجا (أندرويد 7) وتسجيل فيسبوك WebView داخلي معزول لكل نسخة من غير Chrome أو Play services"
+  "notes": "Facebook login browser page fix"
 }
