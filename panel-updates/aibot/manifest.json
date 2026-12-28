@@ -1,15 +1,15 @@
 {
   "app": "aibot",
-  "version": "2.0",
-  "version_code": 2,
-  "apk_sha256": "e3968949ffe7777061381a739200deec0e8eda92a386d7124e7a5f049003a4a8",
-  "apk_size": 5416094,
+  "version": "3.0",
+  "version_code": 3,
+  "apk_sha256": "c7c500d3a24d7e1407c9cd350eec46645aca6e3e813a5864f9b00d1762b69b50",
+  "apk_size": 5432478,
   "segments": [
     {
       "name": "seg00.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg00.b64",
-      "sha256": "cbf86ad005304b49ff666ac6718441729e89d361f6a3051b39cbc99dcd73a17c",
-      "size": 1303
+      "sha256": "3136f3c2418b50c2c9464ff96cf9fc3b9708b3ef2506fed7c3ad5515e2929145",
+      "size": 1302
     },
     {
       "name": "seg01.b64",
@@ -26,14 +26,14 @@
     {
       "name": "seg03.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg03.b64",
-      "sha256": "05b8d7a05767b6e43041b548cd510250dbc01addd8b07a908e06ff0239f8d0e0",
-      "size": 1099
+      "sha256": "f6007c89dfe2eee8421f58d737c1164a235cd58406aff03fc4e25b2c8d56be7a",
+      "size": 1100
     },
     {
       "name": "seg04.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg04.b64",
-      "sha256": "e448d2eabf1d6b4b789bd58aa397986f645ed29c02ff5f3e3332ff3658f35d22",
-      "size": 44339
+      "sha256": "3e0187eb6299c98e292640cd338bd8f34cbbbfdd9e62baebf91a4e1b3667bce5",
+      "size": 60734
     },
     {
       "name": "seg05.b64",
@@ -74,27 +74,27 @@
     {
       "name": "seg11.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg11.b64",
-      "sha256": "3aa8a546493c08eb896ee73c06240a0b987dd1e32d871a316086028f716c854d",
-      "size": 736
+      "sha256": "f4c236bcb7f682956f65a36fc69f4ea1ae1dd27407cd6b56df127a007bcf1b49",
+      "size": 735
     },
     {
       "name": "seg12.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg12.b64",
-      "sha256": "0da843fa8a6174923e8802c487302923ddb06dcc8007a96654f9c8de8825eaaa",
-      "size": 1119
+      "sha256": "35232eefff8cb74862f0c9f8477f0978b11402c6a87e288a2491ec83ec297632",
+      "size": 1116
     },
     {
       "name": "seg13.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg13.b64",
-      "sha256": "efbe1a75977e095d9ff8f834751b39fc854af8fd00b9a1d7602a40d8a84a096c",
-      "size": 6691
+      "sha256": "61e9f14121ded3fdee234cdafeee2fc3d1908f7b71d93729c29c29ecf4f96bbc",
+      "size": 6684
     },
     {
       "name": "seg14.b64",
       "url": "https://raw.githubusercontent.com/taysonrofan2021-hash/TAYSONX-Android/main/panel-updates/aibot/parts/seg14.b64",
-      "sha256": "649cdb6e8a3ff9fa3df7fa1dfec5f25c3fcdb9ed22a6c1f26430e019f29ecded",
+      "sha256": "1e79ff2696df74591923371a59ea72fa38a02e7fdf074df0a70d530371d8c30a",
       "size": 1182
     }
   ],
-  "notes": "تصميم رائع واضح + تحديث من داخل البرنامج بأجزاء متغيرة بس، النموذج والبيانات محفوظة"
+  "notes": "ورشة APK: رفع وفحص وفك وبحث وتعديل وإعادة بناء وتوقيع وتثبيت + احترافية تخطيط وخطوات متسلسلة وتحقق وذاكرة ملخصة"
 }
